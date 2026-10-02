@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Contact Khan Aurelia for luxury construction and architectural projects in Dubai."
+    />
+
+    <title>Contact Us | Khan Aurelia®</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="logo"> KHAN AURELIA<span>®</span> </a>
+
+      <nav class="desktop-nav">
+        <a href="index.html"> HOME </a>
+
+        <a href="about.html"> ABOUT US </a>
+
+        <a href="services.html"> SERVICES </a>
+
+        <a href="contact.html" class="active"> CONTACT US </a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="mobile-menu">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT US</a>
+      <a href="services.html">SERVICES</a>
+      <a href="contact.html">CONTACT US</a>
+    </div>
+
+    <main>
+      <section class="page-hero contact-hero">
+        <div class="page-hero-meta">
+          <span>03 /</span>
+          <span>CONTACT</span>
+        </div>
+
+        <div class="page-hero-content">
+          <p class="eyebrow">START A CONVERSATION</p>
+
+          <h1>
+            Let's build
+            <em>what comes next.</em>
+          </h1>
+
+          <p>
+            Tell us about your project, your vision and what you want to create.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-grid">
+        <div class="contact-information">
+          <p class="eyebrow">KHAN AURELIA®</p>
+
+          <h2>
+            Your next villa.
+            <br />
+            Your next landmark.
+          </h2>
+
+          <div class="contact-detail">
+            <span>LOCATION</span>
+
+            <p>Dubai, United Arab Emirates</p>
+          </div>
+
+          <div class="contact-detail">
+            <span>EMAIL</span>
+
+            <a href="mailto:khan.3bdullah@gmail.com">
+              khan.3bdullah@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-detail">
+            <span>AVAILABILITY</span>
+
+            <p>UAE / GCC</p>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name"> YOUR NAME </label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="email"> EMAIL </label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="phone"> PHONE </label>
+
+              <input type="tel" id="phone" name="phone" placeholder="+971" />
+            </div>
+
+            <div class="form-field">
+              <label for="project"> PROJECT TYPE </label>
+
+              <select id="project" name="project">
+                <option value="">Select project type</option>
+
+                <option value="Luxury Villa">Luxury Villa</option>
+
+                <option value="Commercial Development">
+                  Commercial Development
+                </option>
+
+                <option value="Interior Fit-Out">Interior Fit-Out</option>
+
+                <option value="Renovation">Renovation</option>
+
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="message"> TELL US ABOUT YOUR PROJECT </label>
+
+              <textarea
+                id="message"
+                name="message"
+                rows="7"
+                placeholder="Tell us about your vision..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="gold-button submit-button">
+              SEND ENQUIRY
+              <span>↗</span>
+            </button>
+
+            <p id="formMessage" class="form-message"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact-bottom">
+        <p class="eyebrow">DUBAI / UAE</p>
+
+        <h2>
+          Architecture for
+          <em>the next generation.</em>
+        </h2>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong> KHAN AURELIA® </strong>
+
+        <p>Luxury construction & architectural development.</p>
+      </div>
+
+      <div>
+        <p>DUBAI, UNITED ARAB EMIRATES</p>
+
+        <a href="mailto:khan.3bdullah@gmail.com"> khan.3bdullah@gmail.com </a>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="services.html">SERVICES</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
